@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopora — UI/UX Concept Prototype by Saad Solutions</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div><p class="eyebrow">SAMPLE / CONCEPT PROJECT · SAAD SOLUTIONS</p><h1>Shopora</h1><p>Fashion e-commerce UI/UX design — mobile app + web. Fictional brand, demo products &amp; prices.</p></div>
+<nav aria-label="Prototype screens">
+<button data-show="all" class="active">All screens</button><button data-show="mobile">Mobile</button><button data-show="web">Web</button></nav></header>
+
+<main>
+<section class="grid" id="mobile">
+<!-- HOME -->
+<article class="phone" aria-label="Mobile Home screen"><div class="notch"></div><div class="screen">
+<div class="row between"><span class="logo">shopora<span>.</span></span><span class="icons">⌕&nbsp;&nbsp;♡&nbsp;&nbsp;👜<b class="badge">2</b></span></div>
+<p class="hello">Good morning, Ayesha</p><h2>Find a look<br>you'll <em>love.</em></h2>
+<label class="search">⌕ <input placeholder="Search dresses, shoes, bags…" aria-label="Search products"></label>
+<div class="chips"><button class="chip on">All</button><button class="chip">Dresses</button><button class="chip">Shoes</button><button class="chip">Bags</button><button class="chip">Sale</button></div>
+<div class="hero"><div><small>NEW SEASON</small><h3>The Autumn Edit</h3><p>Up to 30% off demo picks</p><button class="btn light">Shop now</button></div><div class="art dress" aria-hidden="true"></div></div>
+<div class="row between"><h4>Trending now</h4><a href="#listing">See all</a></div>
+<div class="cards">
+<div class="card"><div class="thumb t1"><span class="heart">♡</span></div><b>Ivory Wrap Dress</b><small>★ 4.8 · Demo</small><p>$49 <s>$69</s></p></div>
+<div class="card"><div class="thumb t2"><span class="heart">♡</span></div><b>Terracotta Tote</b><small>★ 4.9 · Demo</small><p>$38 <s>$52</s></p></div>
+</div><nav class="tabbar"><span class="on">⌂<small>Home</small></span><span>▦<small>Shop</small></span><span>♡<small>Saved</small></span><span>◉<small>Profile</small></span></nav>
+</div><p class="cap">01 · Home</p></article>
+
+<!-- LISTING -->
+<article class="phone" id="listing" aria-label="Mobile Product Listing screen"><div class="notch"></div><div class="screen">
+<div class="row between"><span>←</span><b>Dresses</b><span>⇅ Filter</span></div>
+<p class="muted">128 demo products</p>
+<div class="chips"><button class="chip on">All sizes</button><button class="chip">S</button><button class="chip">M</button><button class="chip">L</button><button class="chip">Under $50</button></div>
+<div class="cards">
+<div class="card"><div class="thumb t1"></div><b>Ivory Wrap Dress</b><small>★ 4.8 (212)</small><p>$49 <s>$69</s></p><button class="btn small add">Add to bag</button></div>
+<div class="card"><div class="thumb t3"></div><b>Sage Slip Dress</b><small>★ 4.7 (164)</small><p>$44</p><button class="btn small add">Add to bag</button></div>
+<div class="card"><div class="thumb t4"></div><b>Plum Evening Dress</b><small>★ 4.9 (98)</small><p>$72 <s>$95</s></p><button class="btn small add">Add to bag</button></div>
+<div class="card"><div class="thumb t5"></div><b>Sand Linen Dress</b><small>★ 4.6 (301)</small><p>$39</p><button class="btn small add">Add to bag</button></div>
+</div><p class="toast" role="status" aria-live="polite"></p>
+<nav class="tabbar"><span>⌂<small>Home</small></span><span class="on">▦<small>Shop</small></span><span>♡<small>Saved</small></span><span>◉<small>Profile</small></span></nav>
+</div><p class="cap">02 · Product Listing</p></article>
+
+<!-- DETAIL -->
+<article class="phone" aria-label="Mobile Product Detail screen"><div class="notch"></div><div class="screen">
+<div class="detail-art"><div class="row between"><span class="pillbtn">←</span><span class="pillbtn">♡</span></div><div class="art dress big"></div><div class="dots">● ○ ○</div></div>
+<div class="row between"><div><h3>Ivory Wrap Dress</h3><small>★ 4.8 · 212 reviews · Demo</small></div><p class="price">$49<br><s>$69</s></p></div>
+<p class="muted">Soft drape, adjustable waist tie and a midi hem. Concept product copy for design demonstration.</p>
+<b>Size</b><div class="chips sizes"><button class="chip">XS</button><button class="chip">S</button><button class="chip on">M</button><button class="chip">L</button><button class="chip">XL</button></div>
+<b>Colour</b><div class="swatches"><span class="sw ivory on"></span><span class="sw sage"></span><span class="sw plum"></span><span class="sw sand"></span></div>
+<div class="row gap"><button class="btn ghost">♡ Save</button><button class="btn grow add">Add to bag · $49</button></div>
+<p class="muted center">Free demo returns within 30 days</p>
+</div><p class="cap">03 · Product Detail</p></article>
+
+<!-- CART -->
+<article class="phone" aria-label="Mobile Cart and Checkout screen"><div class="notch"></div><div class="screen">
+<div class="row between"><span>←</span><b>Your bag (2)</b><span></span></div>
+<div class="steps"><span class="done">Bag</span>—<span class="done">Delivery</span>—<span>Pay</span></div>
+<div class="line"><div class="thumb t1 mini"></div><div class="grow"><b>Ivory Wrap Dress</b><small>Size M · Ivory</small><div class="qty"><button aria-label="Decrease quantity">−</button><span>1</span><button aria-label="Increase quantity">+</button></div></div><b>$49</b></div>
+<div class="line"><div class="thumb t2 mini"></div><div class="grow"><b>Terracotta Tote</b><small>One size</small><div class="qty"><button aria-label="Decrease quantity">−</button><span>1</span><button aria-label="Increase quantity">+</button></div></div><b>$38</b></div>
+<label class="field">Promo code<input placeholder="Try DEMO10"></label>
+<div class="totals"><p><span>Subtotal</span><b>$87.00</b></p><p><span>Delivery</span><b>Free</b></p><p class="grand"><span>Total</span><b>$87.00</b></p></div>
+<button class="btn wide" id="checkout">Checkout securely →</button>
+<p class="muted center" id="checkoutMsg">Demo checkout — no real payment</p>
+</div><p class="cap">04 · Cart / Checkout</p></article>
+
+<!-- PROFILE -->
+<article class="phone" aria-label="Mobile Profile screen"><div class="notch"></div><div class="screen">
+<div class="profile-head"><div class="avatar">A</div><div><h3>Ayesha Khan</h3><small>Demo account · Gold member</small></div><span>⚙</span></div>
+<div class="stats"><div><b>12</b><small>Orders</small></div><div><b>840</b><small>Points</small></div><div><b>18</b><small>Saved</small></div></div>
+<h4>My orders</h4>
+<div class="order"><div><b>Order #DEMO-1042</b><small>Arriving Thu · 2 items</small></div><span class="tag">On its way</span></div>
+<div class="order"><div><b>Order #DEMO-1031</b><small>Delivered · 1 item</small></div><span class="tag soft">Delivered</span></div>
+<ul class="menu"><li>♡ &nbsp;Wishlist <span>›</span></li><li>⌂ &nbsp;Addresses <span>›</span></li><li>▭ &nbsp;Payment methods <span>›</span></li><li>◔ &nbsp;Notifications <span>›</span></li><li>? &nbsp;Help &amp; support <span>›</span></li></ul>
+<nav class="tabbar"><span>⌂<small>Home</small></span><span>▦<small>Shop</small></span><span>♡<small>Saved</small></span><span class="on">◉<small>Profile</small></span></nav>
+</div><p class="cap">05 · Profile</p></article>
+</section>
+
+<section id="web" class="webwrap">
+<article class="browser" aria-label="Web homepage screen">
+<div class="chrome"><span></span><span></span><span></span><div class="url">shopora.example — concept demo</div></div>
+<div class="webnav"><span class="logo">shopora<span>.</span></span><nav>New In&nbsp;&nbsp; Women&nbsp;&nbsp; Shoes&nbsp;&nbsp; Bags&nbsp;&nbsp; Sale</nav><span>⌕ &nbsp;♡ &nbsp;👜 (2) &nbsp;<button class="btn small">Sign in</button></span></div>
+<div class="webhero"><div><small>NEW SEASON · DEMO COLLECTION</small><h2>Wear the<br><em>story</em> you<br>want to tell.</h2><p>Concept fashion storefront designed for clarity, warmth and fast checkout — on every screen size.</p><button class="btn">Shop the edit</button> <button class="btn ghost">Explore lookbook</button><div class="trust"><span>★ 4.8 demo rating</span><span>Free demo returns</span><span>Secure checkout</span></div></div>
+<div class="webart"><div class="art dress big"></div><div class="floatcard"><b>Ivory Wrap Dress</b><small>★ 4.8 · $49 <s>$69</s></small></div></div></div>
+<div class="webrow"><h3>Trending now</h3><a href="#listing">View all →</a></div>
+<div class="webcards">
+<div class="card"><div class="thumb t1"></div><b>Ivory Wrap Dress</b><small>★ 4.8</small><p>$49 <s>$69</s></p></div>
+<div class="card"><div class="thumb t2"></div><b>Terracotta Tote</b><small>★ 4.9</small><p>$38 <s>$52</s></p></div>
+<div class="card"><div class="thumb t3"></div><b>Sage Slip Dress</b><small>★ 4.7</small><p>$44</p></div>
+<div class="card"><div class="thumb t4"></div><b>Plum Evening Dress</b><small>★ 4.9</small><p>$72 <s>$95</s></p></div>
+</div></article><p class="cap dark">06 · Web Homepage (responsive)</p>
+</section>
+</main>
+<footer>Shopora is a fictional concept by <b>Saad Solutions</b> for the Guru service “UI UX Design for Websites &amp; Mobile Apps”. No real products, prices or checkout.</footer>
+<script src="app.js"></script></body></html>
